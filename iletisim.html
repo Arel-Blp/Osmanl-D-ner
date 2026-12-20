@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim | Osmanlı Döner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container navbar">
+        <div class="logo">OSMANLI DÖNER</div>
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="hakkımızda.html">Hakkımızda</a>
+            <a href="menu.html">Menümüz</a>
+            <a href="iletisim.html">İletişim</a>
+        </nav>
+    </div>
+</header>
+
+<div class="page-title">
+    <h1>İletişim</h1>
+    <p>Bizimle iletişime geçin.</p>
+</div>
+
+<section>
+    <div class="container contact-grid">
+
+        <div class="contact-box">
+            <h2>Adres Bilgilerimiz</h2>
+
+            <br>
+
+            <p><strong>İşletme:</strong> Osmanlı Döner</p>
+
+            <br>
+
+           <a href="https://www.google.com/maps/search/?api=1&query=Osmanlı+Döner+Hüseyinağa+Tarlabaşı+Blv+No:85+D+Beyoğlu+İstanbul"
+   target="_blank">
+            Konum:
+            <br>
+             Hüseyinağa, Tarlabaşı Blv No:85/D,
+                Beyoğlu / İstanbul
+            <br>
+            
+            <p>
+                <strong>Telefon:</strong><br>
+                <a href="tel:+902122433310">0212 243 33 10</a>
+            </p>
+
+            <br>
+
+            
+
+        </div>
+
+        <div class="contact-box">
+
+            <h2>Bize Mesaj Gönderin</h2>
+
+            <form action="#" method="post">
+
+                <label>Adınız Soyadınız</label>
+                <input type="text" placeholder="Adınızı yazın" required>
+
+                <label>E-posta</label>
+                <input type="email" placeholder="E-posta adresiniz" required>
+
+                 <label for="telefon">Telefon Numaranız *</label>
+
+                 <input
+                 type="tel"
+                 id="telefon"
+                 name="telefon"
+                 placeholder="05XX XXX XX XX"
+                 pattern="05[0-9]{9}"
+                  minlength="11"
+                 maxlength="11"
+                 inputmode="numeric"
+                 title="Lütfen 05XXXXXXXXX formatında 11 haneli telefon numarası girin."
+                 required>
+                
+                
+                <label>Konu</label>
+
+                <select>
+                    <option>Genel Bilgi</option>
+                    <option>Menü Hakkında</option>
+                    <option>Öneri</option>
+                    <option>Şikayet</option>
+                </select>
+
+                <label>Mesajınız</label>
+                <textarea placeholder="Mesajınızı yazın"></textarea>
+
+                <button type="submit" class="btn">
+                    Gönder
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 <span>Osmanlı Döner</span>
+</footer>
+
+</body>
+</html>
